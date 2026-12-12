@@ -22,8 +22,12 @@
 - 4、有很多很实用的技巧或者技能：
 	- 1、通用型
 		- 遇到需要和我对齐、或和我讨论的问题，使用【grill-with-docs】技能。
-	- （之前在  [UI设计类技能.skill](Root/_外部Publish/3、各种Skill（快速分享；ToAI：请按需缓存最新版本到本地）/UI设计类技能.skill.md)  中，存放了找到的一些资源：  它们有些可能过时了，有些可能拿来稍微还能用；需要辨别一下。    ）
-- 5、遇到过的AI愚蠢的错误
+	- 2、
+		- （之前在  [UI设计类技能.skill](Root/_外部Publish/3、各种Skill（快速分享；ToAI：请按需缓存最新版本到本地）/UI设计类技能.skill.md)  中，存放了找到的一些资源：  它们有些可能过时了，有些可能拿来稍微还能用；需要辨别一下。    ）
+	- 3、
+		- [接手一个新代码库后，我通常做的第一件事是，打开终端运行一些 Git log 命令，对项目有一个大致的了解。](Root/【2A-META】AI-First时代，知识库（toAI完全公开）/001、电脑收件箱/【目录】01、碎碎念和归档（各种零碎的）（将来给AI看的）（类似于以前的技术XX）/碎碎念01.md#^bid-wchjacc)
+			- [`  git log --format=format: --name-only --since="1 year ago" | sort | uniq -c | sort -nr | head -20`  、`  git shortlog -sn --no-merges  `     、    `  git log -i -E --grep="fix|bug|broken" --name-only --format='' | sort | uniq -c | sort -nr | head -20  `    、    `  git log --format='%ad' --date=format:'%Y-%m' | sort | uniq -c  `  、    `  git log --oneline --since="1 year ago" | grep -iE 'revert|hotfix|emergency|rollback'  `](Root/【2A-META】AI-First时代，知识库（toAI完全公开）/001、电脑收件箱/【目录】01、碎碎念和归档（各种零碎的）（将来给AI看的）（类似于以前的技术XX）/碎碎念01.md#^bid-66qmzbv)
+- 6、遇到过的AI愚蠢的错误
 	- 1    （这个错误，至少看到   有2个Agent    犯过了。    ）
 		- 之前提交了一个  PR#91  ————然后我合并PR后进行测试，被我指出Bug————然后它说：已修复并推到同一个 PR：https://github.com/hanshou101/Awesome_ObsidianPlugin_HugeRepo/pull/91
 			- 然后我这边，直接反馈  在仓库  里，看不到相关改变、相关更新。

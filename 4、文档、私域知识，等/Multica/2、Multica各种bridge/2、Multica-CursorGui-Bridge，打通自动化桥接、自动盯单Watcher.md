@@ -8,8 +8,8 @@
 
 - 测试图片：
 	- 1
-		- ![|500x281](./assets/image.png)
+		- ![|500x281](Root/_外部Publish/4、文档、私域知识，等/Multica/assets/image.png)
 	- 2
-		- ![|500x281](./assets/image-1.png)
+		- ![|500x281](Root/_外部Publish/4、文档、私域知识，等/Multica/assets/image-1.png)
 
 
